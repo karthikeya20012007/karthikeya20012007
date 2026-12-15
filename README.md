@@ -104,6 +104,18 @@ A platform connecting donors, volunteers and receivers, with role-based access c
 
 ---
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karthikeya20012007/karthikeya20012007/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karthikeya20012007/karthikeya20012007/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/karthikeya20012007/karthikeya20012007/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+---
+
 📫 **Reach me:** [karthikeya20012007@gmail.com](mailto:karthikeya20012007@gmail.com) · 📍 Hyderabad, India
 
 *Open to internships and collaborations in ML, backend and security.*
